@@ -1,2 +1,2 @@
 # AWS-EKS-project
-learning to deploy projects in AWS-EKS using Terraform
+Learning to deploy projects in AWS-EKS using Terraform
